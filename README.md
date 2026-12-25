@@ -1,2 +1,2 @@
 # vibers-gate
-Viber's Gate - an isometric fantasy RPG for Windows
+Viber's Gate - An Infinity Engine ClaudeClone prototype 
